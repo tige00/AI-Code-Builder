@@ -1,0 +1,20 @@
+ai-code-builder/
+├─ README.md
+├─ .gitignore
+├─ backend/
+│  ├─ server.js
+│  ├─ package.json
+│  ├─ Dockerfile
+│  └─ .env.example
+├─ android/
+│  ├─ build.gradle (project)
+│  ├─ settings.gradle
+│  ├─ app/
+│  │  ├─ build.gradle
+│  │  ├─ src/main/AndroidManifest.xml
+│  │  ├─ src/main/java/com/example/aicodebuilder/MainActivity.kt
+│  │  ├─ src/main/java/com/example/aicodebuilder/network/ApiService.kt
+│  │  └─ src/main/java/com/example/aicodebuilder/ui/AIBuilderApp.kt
+└─ .github/
+   └─ workflows/
+      └─ android-build.yml
